@@ -179,7 +179,7 @@
             <ul>
                 <li>
                     <h4>Do we retain the Face Data?</h4>
-                    <p>Our app does not retain any input face data. Once the analysis is complete, all input face data is immediately discarded.</p>
+                    <p>Our servers do not keep your photo: it is used only to create your result. Our AI partners handle it as described under "Is data shared with third parties?" below.</p>
                 </li>
                 <li>
                     <h4>Do we store the Result Data & for how much time?</h4>
@@ -187,7 +187,7 @@
                 </li>
                 <li>
                     <h4>Is data shared with third parties?</h4>
-                    <p>Your photo is sent to our cloud provider, Amazon Web Services (AWS), only to analyze it and return your result. We do not sell your data or share it with anyone else for their own use. The processed results are temporarily stored on our server for the aforementioned duration.</p>
+                    <p>Your photo is sent to our server (Google Firebase) and from there to our AI partners, Replicate and OpenAI, only to create your result. Replicate deletes your photo within 1 hour. OpenAI may keep it for up to 30 days to monitor abuse and does not use it to train its models. We do not sell your data or share it with anyone else for their own use. The processed results are temporarily stored on our server for the aforementioned duration.</p>
                 </li>
                 <li>
                     <h4>Does this application collect or use your personal information?</h4>
@@ -210,9 +210,19 @@
                             <th>Privacy</th>
                         </tr>
                         <tr>
-                            <td>Amazon</td>
-                            <td>Analyzing image, photos</td>
-                            <td><a href="https://aws.amazon.com/privacy/">AWS privacy notice</a></td>
+                            <td>Google Firebase</td>
+                            <td>Server, sign-in, analytics, crash reports</td>
+                            <td><a href="https://firebase.google.com/support/privacy">Firebase privacy</a></td>
+                        </tr>
+                        <tr>
+                            <td>Replicate</td>
+                            <td>AI image generation</td>
+                            <td><a href="https://replicate.com/privacy">Replicate privacy policy</a></td>
+                        </tr>
+                        <tr>
+                            <td>OpenAI</td>
+                            <td>AI hair rating, comparison and image generation</td>
+                            <td><a href="https://openai.com/policies/privacy-policy">OpenAI privacy policy</a></td>
                         </tr>
                         <tr>
                             <td>Google Play</td>
